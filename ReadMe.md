@@ -126,6 +126,24 @@ Use this option to package the entire FastAPI backend into a single, standalone 
    ```
    *Now you just need to double-click it to start the background engine, then navigate to your online dashboard URL.*
 
+---
+
+## ⚠️ Troubleshooting: "Windows protected your PC"
+
+If you are running the pre-compiled `.exe` version of the backend on Windows, you may see a blue screen from Microsoft Defender SmartScreen saying **"Windows protected your PC"** when you double-click the file.
+
+### Why does this happen?
+The backend engine is compiled into a standalone executable using a tool called `PyInstaller`. Because this is an independent, open-source project, the `.exe` does not carry an expensive enterprise code-signing certificate. By default, Windows flags any newly downloaded, unsigned executable as an "unrecognized app" as a safety precaution. 
+
+### How to allow the app to run:
+1. On the blue SmartScreen popup, click the **More info** text link just below the warning paragraph.
+2. A new button will appear at the bottom right. Click **Run anyway**.
+3. *(Note: If the Windows Firewall asks for network access when the terminal opens, click **Allow access** so the backend can successfully communicate with your local dashboard).*
+
+
+
+---
+
 
 
 
